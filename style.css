@@ -1,0 +1,35 @@
+body{
+    font-family: verdana;
+    text-align: center;
+}
+
+#myH1{
+    color: rgb(21, 108, 185);
+}
+
+#myBtn,#rollBtn{
+    display: block;
+    margin: 0 auto;
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: rgb(21, 108, 185);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+#myBtn:hover,#rollBtn:hover{
+    background-color: rgb(21, 108, 185, 0.8);
+}
+#myBtn:active,#rollBtn:active{
+    background-color: rgb(21, 108, 185, 0.6);
+}
+#result,#diceResult{
+    font-size: 7rem;
+    margin-top: 20px;
+    height: 120px;
+}
+#myLabel1,#myLabel2,#myLabel3{
+    font-size: 3em;
+}
